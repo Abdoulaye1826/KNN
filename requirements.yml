@@ -1,0 +1,14 @@
+# This file may be used to export an environment using command: micromamba env export > requirements.yml
+# Put your dependency libraries next
+# Please note that the libraries must be compatible with university workstations running Linux
+# to create an environment from this file use command: micromamba create -n monenv -f requirements.yml
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - notebook
+  - ipykernel
